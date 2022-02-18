@@ -1,4 +1,5 @@
 # Learning-journal wiki!
-* [ ] vertx
+* [ ] play with vertx
+* [ ] refactor vertx-wiki project for v4.2x
 * [ ] java typed syntax
 * [ ] kafka streaming app - 100 days of kafka link
