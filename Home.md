@@ -1,1 +1,3 @@
-Welcome to the learning-journal wiki!
+# learning-journal wiki!
+
+* [[semantic versioning]]
