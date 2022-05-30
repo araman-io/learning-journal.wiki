@@ -8,3 +8,7 @@ Explored DataFrame and DataSets further. DataSets are typesafe versions of DataF
 Bought a udemy course to work on some more realistic examples of [[Apache Spark]]
 Installed spark ecosystem on the local environmentt. 
 having python3 and java on the wsl made it as easy as unzipping the distro
+
+**Day 4 : 30 Math 22**
+More hands on examples with RDD. Also learning / playing with python the side
+Managed to get Visual Studio Code + wsl + spark eco system work together so has made writing code a little more simpler
