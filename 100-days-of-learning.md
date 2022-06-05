@@ -15,3 +15,6 @@ Managed to get Visual Studio Code + wsl + spark eco system work together so has 
 
 **Day 5: 31 May 22**
 Finally got around to using DataFrame on pyspark. Made a lot of sense. Enjoying. There is something to be said about the simplicity of SQL. Everyone likes to emulate a kind of SQL for their data stores and data compute platforms. 
+
+**Day 6: 5 June 22**
+Took a short break for the queens jubilee weekend. More hands on practice with pyspark dataframe apis
