@@ -18,3 +18,6 @@ Finally got around to using DataFrame on pyspark. Made a lot of sense. Enjoying.
 
 **Day 6: 5 June 22**
 Took a short break for the queens jubilee weekend. More hands on practice with pyspark dataframe apis
+
+**Day 7: 9 June 22**
+Need to be consistent and avoid null days in between. Today scanned through the apache storm literature and code samples. Will play with it in  the coming days.. 
