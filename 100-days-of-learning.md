@@ -21,3 +21,7 @@ Took a short break for the queens jubilee weekend. More hands on practice with p
 
 **Day 7: 9 June 22**
 Need to be consistent and avoid null days in between. Today scanned through the apache storm literature and code samples. Will play with it in  the coming days.. 
+
+
+# Reset 1
+** Day 1: Dived into the fundamentals of apache kafka via https://developer.confluent.io. Tomorrow to some hands on coding as well. 
