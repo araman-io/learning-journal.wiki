@@ -25,3 +25,11 @@ Need to be consistent and avoid null days in between. Today scanned through the 
 
 # Reset 1
 ** Day 1: Dived into the fundamentals of apache kafka via https://developer.confluent.io. Tomorrow to some hands on coding as well. 
+
+** 22/Jun/22: Dived a little deeper into ksqldb. Fascinating to see stream processing has been simplified to streams and tables. A stream represents the inflight events on a topic and the table represents a snapshot of a computation. 
+Stream as Table
+A stream can be considered a changelog of a table, as the aggregation of a stream of updates over time yields a table.
+
+Table as Stream
+A table can be considered a snapshot, at a point in time, of the latest value for each key in a stream (a stream’s data records are key-value pairs). The observation of changes to a table over time yields a stream.
+
