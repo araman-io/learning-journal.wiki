@@ -34,3 +34,5 @@ Table as Stream
 A table can be considered a snapshot, at a point in time, of the latest value for each key in a stream (a stream’s data records are key-value pairs). The observation of changes to a table over time yields a stream.
 
 ** 23 June: played with code and wrote a trivial producer. Getting to learn some of the new features which java has introduced since the last time I heavily used it
+
+** 24 June: wrote some more producer code with call backs using string serializer and avro serializer. Read about the schemaregistry and how it can be used to maintain backward compatability for the events flowing through various topics. The concept of 'subjects' in a schema registry is still confusing and not entirely sure if it is needed. 
