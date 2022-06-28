@@ -36,3 +36,7 @@ A table can be considered a snapshot, at a point in time, of the latest value fo
 ** 23 June: played with code and wrote a trivial producer. Getting to learn some of the new features which java has introduced since the last time I heavily used it
 
 ** 24 June: wrote some more producer code with call backs using string serializer and avro serializer. Read about the schemaregistry and how it can be used to maintain backward compatability for the events flowing through various topics. The concept of 'subjects' in a schema registry is still confusing and not entirely sure if it is needed. 
+
+** 27 June: started looking at the kafka streams examples. Built and deployed a topology to count words. However the application is refusing to run since it cant satisfy some dependencies on rocksdb
+
+** 28 June: 2nd day in a row and stuck with the issue of unsatisifiedlinkdependency with rocksdb.
