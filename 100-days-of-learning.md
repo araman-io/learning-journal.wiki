@@ -40,3 +40,5 @@ A table can be considered a snapshot, at a point in time, of the latest value fo
 ** 27 June: started looking at the kafka streams examples. Built and deployed a topology to count words. However the application is refusing to run since it cant satisfy some dependencies on rocksdb
 
 ** 28 June: 2nd day in a row and stuck with the issue of unsatisifiedlinkdependency with rocksdb.
+
+** 4 July: read about SLO / SLI / Error budget / burn rate https://medium.com/expedia-group-tech/error-budget-policy-adoption-at-expedia-group-7d80d41c4a8b
