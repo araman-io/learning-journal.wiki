@@ -44,3 +44,14 @@ A table can be considered a snapshot, at a point in time, of the latest value fo
 ** 4 July: read about SLO / SLI / Error budget / burn rate https://medium.com/expedia-group-tech/error-budget-policy-adoption-at-expedia-group-7d80d41c4a8b
 
 ** 5 July: the kafka streaming code finally worked. Well it was working all along. With some help from Vithun, we suspect that the console and web ui didnt have appropriate serdes hints to display the count figures. They were consistently appearing in the .peek() though. Also refreshed SRE concepts like SLO, SLA, error budgets. Found this underrated video https://www.youtube.com/watch?v=n4Wf14e2jxQ
+
+** 6 July: Investigated openid tracing
+
+** 10 July: revisted cassandra columnar datastores. 
+
+
+More topics
+* materialized views in cassanra
+* cassandra data types
+* cassandra schema evolution tools
+* complete investigation on opentelemetry
