@@ -49,9 +49,12 @@ A table can be considered a snapshot, at a point in time, of the latest value fo
 
 ** 10 July: revisted cassandra columnar datastores. 
 
+** 11 july: more investigation into the cassandara datastores. This is one data store which has prioritized a query lead desgin approach. Fascinating. Spoke to the SSIB team about their design choices and got a better understanding. No real reason apart from the fact that this was the only provisioned data store. Will play a bit more with the cql queries before going back to other topics
+
 
 More topics
 * materialized views in cassanra
 * cassandra data types
 * cassandra schema evolution tools
 * complete investigation on opentelemetry
+* flux cd
