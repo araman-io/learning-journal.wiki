@@ -1,3 +1,6 @@
+## Homebrew installed packages
+
+```
 brotli
 c-ares
 ca-certificates
@@ -78,3 +81,4 @@ shortcutdetective
 stoplight-studio
 visual-studio-code
 zoom
+```
