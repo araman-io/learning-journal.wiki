@@ -1,5 +1,3 @@
-# learning-journal wiki!
-[[100 days of learning]]
-
-# Notes
+## Notes
+* [[domain driven design]]
 * [[semantic versioning]]
