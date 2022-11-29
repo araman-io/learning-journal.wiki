@@ -1,3 +1,11 @@
+## Vim Plugins
+```
+ctrlp.vim
+nerdtree
+sensible
+vimwiki
+```
+
 ## Homebrew installed packages
 
 ```
