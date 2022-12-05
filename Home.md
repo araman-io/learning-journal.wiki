@@ -1,3 +1,5 @@
-## Notes
-* [[domain driven design]]
-* [[semantic versioning]]
+# [[People]]
+
+# [[Processes]]
+
+# [[Technologies]]
