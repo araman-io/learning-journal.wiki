@@ -1,5 +1,6 @@
 ## Orchestration vs Choreography
 ![image](https://user-images.githubusercontent.com/8291926/204630138-3d6d804d-2f60-4ead-a2a8-7d8f15309633.png)
+![image](https://user-images.githubusercontent.com/8291926/206222457-3287a8d2-76d1-423b-9b48-ba8763d9ea32.png)
 
 In **Orchestration**, there's a service that acts as a controller and handles communications between individual microservices. Doing so ensures that each service performs its assigned part.
 
@@ -16,5 +17,6 @@ In **Orchestration**, there's a service that acts as a controller and handles co
 
 ## References
 * https://blog.sparkfabrik.com/en/orchestration-vs-choreography
+* https://twitter.com/bytebytego/status/1600383451391471617
 
-
+## References
