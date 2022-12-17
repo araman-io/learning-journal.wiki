@@ -1,5 +1,5 @@
-# [[People]]
+### [[People]]
 
-# [[Processes]]
+### [[Processes]]
 
-# [[Technologies]]
+### [[Technologies]]
