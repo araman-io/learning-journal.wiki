@@ -13,17 +13,12 @@ a product has a few key characteristics:
 
 **Platform**: Platforms are the back-end technology capabilities, whether provided by individual systems or by assemblies of multiple systems, that power products, as well as the enterprise more broadly. Platform teams focus on making an organization’s core systems accessible, reusable, and modern so that they better enable products. This collaborative approach sometimes calls for platform experts to join product teams temporarily. Make sure that product teams depend on platform teams but that platform teams never depend on product teams. The idea is to prevent any one product team from restricting the work of a platform team because that can interfere with what other product teams want to do. The one-way nature of dependencies between products and platforms might require product teams to postpone the release of certain features while platforms are being updated and to fast-track other features in the meantime.
 
-a platform team as the producers of the platform service to a range of consumers – the value-stream oriented product teams.
-
-Value stream-aligned teams focus on a single value (or revenue) stream, because that singular laser focus on the success of their product maximises the return on investment. However, it’s not efficient or effective for each stream-aligned team to use and maintain all the underlying technology beneath it. a platform team as the producers of the platform service to a range of consumers – the value-stream oriented product teams.
-
-Value stream-aligned teams focus on a single value (or revenue) stream, because that singular laser focus on the success of their product maximises the return on investment. However, it’s not efficient or effective for each stream-aligned team to use and maintain all the underlying technology beneath it.
-
 A platform should:
-
 * Reduce Developer Cognitive Load – software developers can be overloaded with system complexity, tooling, documentation, and organisational noise. The PaaP approach intends to reduce that cognitive load so that developers can focus on solving the problem and providing business value, quickly.
 * Reduce Operational Burden – this includes everything from reducing utilisation of people, reducing friction and handoffs, improving observability, to capacity management, and documentation. Basically – making everyone’s jobs easier alongside maximising the technology ROI for the business.
 * Optimise for Fast Flow – most, maybe all, organisations want to reduce the time it takes for an idea to begin returning value. This is true of commercial businesses, public sector, and other organisations such as charities.  This involves optimising the technology for flow (automation, CI/CD tooling etc) as well as people, processes and practices. This is why we can’t separate the People from the Platform: the PaaP approach is not solely technological.
+
+**Value stream-aligned teams** focus on a single value (or revenue) stream, because that singular laser focus on the success of their product maximises the return on investment. However, it’s not efficient or effective for each stream-aligned team to use and maintain all the underlying technology beneath it. A platform team acts as the producers of the platform service to a range of consumers – the value-stream oriented product teams. 
 
 ## Intake model
 ![image](https://user-images.githubusercontent.com/8291926/205652421-75b6e415-b52f-4542-a882-d2a3f8db3428.png)

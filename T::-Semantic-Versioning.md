@@ -7,3 +7,6 @@ Given a version number MAJOR.MINOR.PATCH, increment the:
 Dont be evil. If a version semantics has been inadvertently broken (e.g. introduced a breaking change and only changed the minor version); release a minor version to fix it. 
 
 _from_ [[https://semver.org/#summary]]
+
+# Deprecation
+* Target follows a model where the last 2 consumers of a tobe deprecated service become the defacto owners of the service
