@@ -4,7 +4,7 @@
 * [[P::Team-Topologies]]
 
 ### [[Processes]]
-* [[Pr::Do Decide Delegate Prioritization Framework]]
+* [[Pr::Do Decide Delegate Eisenhower Prioritization Framework]]
 * [[Pr::OKR]]
 * [[Pr::Agile-Funding-Model]]
 * [[Pr::Business-Model-Platforms-vs-Aggregrators]]
