@@ -1,3 +1,0 @@
-* [ ] Platform vs Product
-* [ ] Kotlin
-* [ ] 
