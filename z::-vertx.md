@@ -1,1 +1,14 @@
-[![](https://mermaid.ink/img/pako:eNqNUstqQjEQ_ZWQte0HZOGitO4KBaGru5kmRx16k9xO5l4Q8d87oqWKWppNkjmPOXnsfKwJPviGrxEl4plpLZS74mwMJMqRByrqXonLOw77Htfootb74BIyccSCIqX78BOXBDnC580e5vMz9-AShr5u3XTRjqLyRIrrIGcFc7qIEhyXqX7CNSUjuCg4WHAeepehm5r-sDjGDU6w5qYQRykJWvuH5MNm1441i2DiFUXMfksW4JbNxTVYZtE3qZkbHmM1CfR05IRb1-FnPkMycbLn3h2YndcNMjofbJmworHXzndlb9RxSKZ_SaxVfFhR3zDzNGpdbkv0QWXED-n0ZU6s_Tfh_tO7)](https://mermaid.live/edit/#pako:eNqNUstqQjEQ_ZWQte0HZOGitO4KBaGru5kmRx16k9xO5l4Q8d87oqWKWppNkjmPOXnsfKwJPviGrxEl4plpLZS74mwMJMqRByrqXonLOw77Htfootb74BIyccSCIqX78BOXBDnC580e5vMz9-AShr5u3XTRjqLyRIrrIGcFc7qIEhyXqX7CNSUjuCg4WHAeepehm5r-sDjGDU6w5qYQRykJWvuH5MNm1441i2DiFUXMfksW4JbNxTVYZtE3qZkbHmM1CfR05IRb1-FnPkMycbLn3h2YndcNMjofbJmworHXzndlb9RxSKZ_SaxVfFhR3zDzNGpdbkv0QWXED-n0ZU6s_Tfh_tO7)
+```mermaid
+sequenceDiagram
+    participant MainVerticle
+    participant FooVerticle
+    participant ServiceFacade
+    participant ServiceBinder
+    MainVerticle->>FooVerticle: deploy verticle
+    activate FooVerticle
+    FooVerticle->>ServiceFacade: invoke static create impl method
+    FooVerticle->>ServiceBinder: register address
+    FooVerticle->>ServiceBinder: bind service interface, service impl
+    FooVerticle->>FooVerticle: startPromise.complete
+    deactivate FooVerticle
+```
