@@ -1,5 +1,3 @@
-![image](https://user-images.githubusercontent.com/8291926/205649735-dbecf57b-dc2a-494d-8fda-4ff8cf0f5b83.png)
-
 ## Product
 Products are the technology-enabled offerings used by customers and employees. Their immediate and primary purpose is to enable users to perform activities that create value, in line with a business’s objectives. Product teams focus on serving the needs of end users in ways that generate revenue, lift productivity, or otherwise directly create value for a company. They operate like minibusinesses, responsible for go-to-market planning, user experience, and adoption in addition to technology delivery. For example, a retailer’s search product contributes business value by making it easy for customers to find items on a website or mobile app.
 
@@ -22,8 +20,9 @@ A platform should:
 ## Value stream aligned teams
 Team topologies books calls products teams as value stream aligned teams. They focus on a single value (or revenue) stream, because that singular laser focus on the success of their product maximises the return on investment. They are optimized for fast range of change or _flow_ However, it’s not efficient or effective for each stream-aligned team to use and maintain all the underlying technology beneath it. A platform team acts as the producers of the platform service to a range of consumers – the value-stream oriented product teams. 
 
-## Intake model
-![image](https://user-images.githubusercontent.com/8291926/205652421-75b6e415-b52f-4542-a882-d2a3f8db3428.png)
+## models
+![image](https://user-images.githubusercontent.com/8291926/208287549-3dc846b1-5940-4fec-927c-9bfd8a1954f0.png)
+![image](https://user-images.githubusercontent.com/8291926/208287570-660912cb-31bc-4de8-bcf0-cf915f040601.png)!
 ![image](https://user-images.githubusercontent.com/8291926/205655977-8e79f7a1-8c09-4cc5-b7fd-022d7a2d129c.png)
 
 ### Resources
