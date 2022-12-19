@@ -17,10 +17,21 @@ A platform should:
 * Reduce Operational Burden – this includes everything from reducing utilisation of people, reducing friction and handoffs, improving observability, to capacity management, and documentation. Basically – making everyone’s jobs easier alongside maximising the technology ROI for the business.
 * Optimise for Fast Flow – most, maybe all, organisations want to reduce the time it takes for an idea to begin returning value. This is true of commercial businesses, public sector, and other organisations such as charities.  This involves optimising the technology for flow (automation, CI/CD tooling etc) as well as people, processes and practices. This is why we can’t separate the People from the Platform: the PaaP approach is not solely technological.
 
+What makes a **platform compelling**? Here are a few ideas:
+* The platform is self-service for the overwhelming majority of use cases. **Self-service** is a key defining characteristic for a good platform. The platform should provide a team with self-service access. Specifically it should allow for self-service **provisioning**, self-service **configuration**, and self-service **management** and operation of the platform capabilities and assets. The platform shouldnt be aware what products are running on it. It should offer be responsible for the platform services while product teams take accountability for their products running on platforms.
+* The platform is composable, containing discrete services that can be used independently.
+* The platform does not force an inflexible way of working upon the delivery team. It offers sensible defaults
+* The platform is quick and cheap to start using, with an easy on-ramp (e.g. Quick start guides, documentation, code samples)
+* The platform has a rich internal user community for sharing
+* The platform is secure and compliant by default
+* The platform is up to date
+
 ## Value stream aligned teams
 Team topologies books calls products teams as value stream aligned teams. They focus on a single value (or revenue) stream, because that singular laser focus on the success of their product maximises the return on investment. They are optimized for fast range of change or _flow_ However, it’s not efficient or effective for each stream-aligned team to use and maintain all the underlying technology beneath it. A platform team acts as the producers of the platform service to a range of consumers – the value-stream oriented product teams. 
 
-The tasks that had to wait for another team were 10-12x slower in elapsed time. So dependencies have a real significant impact.
+Optimizing for speed is important. When backlogs gets chained; the tasks that had to wait for another team were 10-12x slower in elapsed time. So dependencies have a real significant impact. This hurts us in many ways: it hurts in pure throughput and responsiveness to customer need, and drives us towards more long-term planning to more efficiently manage dependencies. It also damages a team’s own accountability for outcomes, and for many teams I’ve observed this is a motivation-killer. Teams can find it easy to shift blame and stop seeking their own continuous improvement. It’s not much fun to be in one of the heavily overloaded teams servicing many noisy internal customers either.
+
+
 
 ## models
 ![image](https://user-images.githubusercontent.com/8291926/208287549-3dc846b1-5940-4fec-927c-9bfd8a1954f0.png)
