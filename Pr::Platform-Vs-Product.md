@@ -20,6 +20,8 @@ A platform should:
 ## Value stream aligned teams
 Team topologies books calls products teams as value stream aligned teams. They focus on a single value (or revenue) stream, because that singular laser focus on the success of their product maximises the return on investment. They are optimized for fast range of change or _flow_ However, it’s not efficient or effective for each stream-aligned team to use and maintain all the underlying technology beneath it. A platform team acts as the producers of the platform service to a range of consumers – the value-stream oriented product teams. 
 
+The tasks that had to wait for another team were 10-12x slower in elapsed time. So dependencies have a real significant impact.
+
 ## models
 ![image](https://user-images.githubusercontent.com/8291926/208287549-3dc846b1-5940-4fec-927c-9bfd8a1954f0.png)
 ![image](https://user-images.githubusercontent.com/8291926/208287570-660912cb-31bc-4de8-bcf0-cf915f040601.png)!
