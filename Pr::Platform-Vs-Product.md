@@ -40,3 +40,4 @@ Optimizing for speed is important. When backlogs gets chained; the tasks that ha
 
 ### Resources
 * https://www.mckinsey.com/capabilities/mckinsey-digital/our-insights/products-and-platforms-is-your-technology-operating-model-ready
+* https://martinfowler.com/articles/talk-about-platforms.html
