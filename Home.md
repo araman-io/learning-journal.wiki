@@ -2,7 +2,7 @@
 
 ### [[People]]
 * [[P::Team-Topologies]]
-* [[P::Communciation-Duarte]]
+* [[P::Communication-Duarte]]
 
 ### [[Processes]]
 * [[Pr::Do Decide Delegate Eisenhower Prioritization Framework]]
@@ -15,6 +15,7 @@
 * [[T::Domain-Driven-Design]]
 * [[T::Orchestration-Choreography]]
 * [[T::Semantic-Versioning]]
+* [[T::Container Deployment Models]]
 
 ### [[Personal]]
 * [[per::Desktop-Setup]]
@@ -25,3 +26,4 @@
 * [[z::Cassandra]]
 * [[z::Temporal]]
 * [[z::vertx]]
+
