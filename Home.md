@@ -2,7 +2,7 @@
 
 ### [[People]]
 * [[P::Team-Topologies]]
-* [[P::Communciation Duarte]]
+* [[P::Communciation-Duarte]]
 
 ### [[Processes]]
 * [[Pr::Do Decide Delegate Eisenhower Prioritization Framework]]
