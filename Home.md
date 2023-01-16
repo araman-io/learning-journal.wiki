@@ -1,3 +1,5 @@
+![image](https://user-images.githubusercontent.com/8291926/212644666-fe353cd4-2b4f-41ab-800d-97cbad2b0ed9.png)
+
 * [[Learning-backlog]]
 
 ### [[People]]
