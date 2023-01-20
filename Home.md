@@ -21,6 +21,7 @@
 
 ### [[Personal]]
 * [[per::Desktop-Setup]]
+* [[per::Self Reflection]]
 
 ### Archives
 * [[z:intellij-idea]]
