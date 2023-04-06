@@ -5,6 +5,7 @@
 ### [[People]]
 * [[P::Team-Topologies]]
 * [[P::Communication-Duarte]]
+* [[Development Principles]]
 
 ### [[Processes]]
 * [[Pr::Do Decide Delegate Eisenhower Prioritization Framework]]
