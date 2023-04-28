@@ -1,15 +1,14 @@
 ![image](https://user-images.githubusercontent.com/8291926/212644666-fe353cd4-2b4f-41ab-800d-97cbad2b0ed9.png)
 
-### People / Teams
-* [[Team Topologies]]
+### People / Self
 * [[Communication]]
 * [[Self Reflection Questions]]
 
-### Processes
+### Processes / Teams
 * [[Do Decide Delegate Framework]]
 * [[OKR]]
 * [[Agile Funding Model]]
-* [[Business Model Platforms vs Aggregrators]]
+* [[Business Model Platforms vs Aggregators]]
 * [[Platform Vs Product]]
 
 ### Technologies
@@ -18,7 +17,7 @@
 * [[Orchestration Choreography]]
 * [[Semantic Versioning]]
 * [[Container Deployment Models]]
-* [[intellij idea]]
+* [[IntelliJ IDEA]]
 * [[Apache Spark]]
 * [[Cassandra]]
 * [[Temporal]]
