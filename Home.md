@@ -3,23 +3,23 @@
 ### People / Teams
 * [[Team Topologies]]
 * [[Communication]]
-* [[Development Principles]]
 * [[Self Reflection Questions]]
 
 ### Processes
-* [[Do Decide Delegate Eisenhower Prioritization Framework]]
+* [[Do Decide Delegate Framework]]
 * [[OKR]]
-* [[Agile-Funding-Model]]
-* [[Business-Model-Platforms-vs-Aggregrators]]
-* [[Platform-Vs-Product]]
+* [[Agile Funding Model]]
+* [[Business Model Platforms vs Aggregrators]]
+* [[Platform Vs Product]]
 
 ### Technologies
-* [[Domain-Driven-Design]]
-* [[Orchestration-Choreography]]
-* [[Semantic-Versioning]]
+* [[Development Principles]]
+* [[Domain Driven Design]]
+* [[Orchestration Choreography]]
+* [[Semantic Versioning]]
 * [[Container Deployment Models]]
-* [[intellij-idea]]
-* [[Apache-Spark]]
+* [[intellij idea]]
+* [[Apache Spark]]
 * [[Cassandra]]
 * [[Temporal]]
 * [[vertx]]
