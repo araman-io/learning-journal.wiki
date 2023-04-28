@@ -25,6 +25,7 @@
 
 ### Desktop
 * [[Vim Setup]]
+* [[Windows Utilities]]
 * [[Mac Brew Setup]]
 * [[Mac Excel Shortcuts]]
 * [[Working with PDF]]
