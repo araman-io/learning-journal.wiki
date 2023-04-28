@@ -1,4 +1,5 @@
-* how likely is that you would recommend me to a colleaue
+### Patrick's Key Questions
+* how likely is that you would recommend me to a colleague
 * How good is the quality of my work
 * How productive am I
 * How well do I work with others
