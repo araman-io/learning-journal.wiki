@@ -6,6 +6,7 @@
 
 ### Processes / Teams
 * [[Do Decide Delegate Framework]]
+* [[User Story Map]]
 * [[OKR]]
 * [[Agile Funding Model]]
 * [[Business Model Platforms vs Aggregators]]
