@@ -5,6 +5,7 @@
 * [[Self Reflection Questions]]
 
 ### Processes / Teams
+* [[2 x 2 matrices]]
 * [[Do Decide Delegate Framework]]
 * [[User Story Map]]
 * [[OKR]]
