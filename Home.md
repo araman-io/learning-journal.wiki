@@ -24,6 +24,7 @@
 * [[Cassandra]]
 * [[Temporal]]
 * [[vertx]]
+* [[jwt]]
 
 ### Desktop
 * [[Vim Setup]]
