@@ -32,3 +32,6 @@
 * [[Mac Brew Setup]]
 * [[Mac Excel Shortcuts]]
 * [[Working with PDF]]
+
+### Bike maintainence
+* [[Rim brakes]]
